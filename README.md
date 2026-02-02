@@ -29,7 +29,7 @@ This plugin adds a **Part-only** data exporter that:
 - Navigate to your InvenTree's **Admin Center** and go to the **Plugin Settings** view.
 - Select **Install Plugin**
 - Fill in the form and install.  
-  **Package Name:** `inventree-bellesoft-data-exporter`  
+  **Package Name:** `bellesoft-data-exporter`  
   **Source URL:** `git+https://github.com/BelleSystems/bellesoft-inventree-data-exporter`
 - Enable the plugin once installed.
 
